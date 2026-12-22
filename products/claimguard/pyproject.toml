@@ -1,6 +1,6 @@
 [project]
 name = "claimguard"
-version = "0.1.0"
+version = "0.1.1"
 description = "Claim-vs-signed-artifact integrity checker for GSPC boards"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,3 +13,8 @@ claimguard = "claimguard:main"
 
 [tool.setuptools]
 py-modules = ["claimguard", "canonical"]
+
+[project.urls]
+Homepage = "https://councilof.ai"
+Repository = "https://github.com/CSOAI-ORG/.github/tree/main/products/claimguard"
+"Verify a card" = "https://councilof.ai/gspc-verify/"
